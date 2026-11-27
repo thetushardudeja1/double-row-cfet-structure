@@ -3,6 +3,8 @@
 **A 3D Sentaurus model of imec's double-row complementary FET architecture at 42 nm contacted poly pitch: two CFET stacks, eight nanosheets and six terminals, built, meshed and audited for unintended connections before any electrical simulation.**
 
 > **Status: structural work complete; electrical calibration in progress.** This repository documents the structure, its assumptions and the inspection results. No electrical results are claimed yet. Simulation decks, meshes and geometry files are **not released** (see [What is not released](#what-is-not-released-and-why)).
+>
+> This work may be submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible.
 
 <p align="center">
   <img src="figures/structure_full.png" width="430" alt="Full double-row CFET structure">
