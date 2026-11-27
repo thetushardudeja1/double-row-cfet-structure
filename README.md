@@ -5,6 +5,8 @@
 > **Status: structural work complete; electrical calibration in progress.** This repository documents the structure, its assumptions and the inspection results. No electrical results are claimed yet. Simulation decks, meshes and geometry files are **not released** (see [What is not released](#what-is-not-released-and-why)).
 >
 > This work may be submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible.
+>
+> **Please note.** The figures and results on this page are the author's own and are shown here for information. Do not copy, adapt or redistribute any part of this page without the author's written permission.
 
 <p align="center">
   <img src="figures/structure_full.png" width="430" alt="Full double-row CFET structure">
